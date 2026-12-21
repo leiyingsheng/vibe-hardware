@@ -22,6 +22,6 @@ PYTHONPATH=skills/hardware-design/scripts python3 -B -m unittest discover -s tes
 
 Use new without --demo for an empty two-layer project. Add --size 80 60 for a rectangular outline in mm. The divider demo uses two equal resistors and three exposed probe pads. It is a synthetic workflow example with no assigned operating ratings.
 
-For an existing project, init creates an optional project-local 资料/设计规则/hardware-design.yaml without replacing a file. The project field must match the file stem. Use pcb for geometry and named nets, schematic for wire groups and assembly, and apart for courtyard gaps. Check the [example profile](examples/divider/资料/设计规则/hardware-design.yaml). Keep actual project data and reports private.
+For an existing project, init creates an optional project-local config/hardware-design.yaml without replacing a file. The project field must match the file stem. Use pcb for geometry and named nets, schematic for wire groups and assembly, and apart for courtyard gaps. Check the [example profile](examples/divider/config/hardware-design.yaml). Keep actual project data and reports private.
 
 Read summary.json, unchecked fields, and underlying KiCad reports. Exit 0 means screening completed. Exit 2 or a missing summary indicates incomplete analysis. The entry point expects matching root filenames, local sheets with unique basenames, and saved copper fills. Verify dependencies and measurements before release. The distribution includes five third-party MIT notices alongside the corresponding tools. See [LICENSE](LICENSE).

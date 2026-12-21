@@ -1,6 +1,6 @@
 # 每个项目一份约束
 
-从所选 .kicad_pro 的父目录读取 资料/设计规则/hardware-design.yaml，不向上查找。新工程和 init 会生成草案，已有文件不会覆盖。空缺的专项在摘要 unchecked 中说明。多装配版本使用对应副本和当前导出网表，variant 只标识装配方案，不会切换 KiCad 变体。
+从所选 .kicad_pro 的父目录读取 config/hardware-design.yaml，不向上查找。新工程和 init 会生成草案，已有文件不会覆盖。空缺的专项在摘要 unchecked 中说明。多装配版本使用对应副本和当前导出网表，variant 只标识装配方案，不会切换 KiCad 变体。
 
 | 字段 | 用法 |
 |---|---|

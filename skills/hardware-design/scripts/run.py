@@ -16,7 +16,7 @@ from audit import validate
 
 HERE = Path(__file__).resolve().parent
 VENDOR = HERE / "vendor"
-CONFIG = Path("资料/设计规则/hardware-design.yaml")
+CONFIG = Path("config/hardware-design.yaml")
 
 
 def read(path):
