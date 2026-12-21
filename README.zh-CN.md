@@ -1,4 +1,6 @@
-# Hardware Design Skills
+# Vibe Hardware
+
+**随心造硬件** · 用自然语言描述需求，用 KiCad 设计和检查电路板。
 
 [English](README.md) · [总入口](skills/hardware-design/SKILL.md) · [配置说明](skills/hardware-design/references/config.md) · [第三方许可](skills/hardware-design/references/sources.md)
 

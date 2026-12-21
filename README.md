@@ -1,4 +1,6 @@
-# Hardware Design Skills
+# Vibe Hardware
+
+*From an idea to a KiCad board, in your own words.*
 
 [简体中文](README.zh-CN.md) · [Entry skill](skills/hardware-design/SKILL.md) · [Sources](skills/hardware-design/references/sources.md)
 
