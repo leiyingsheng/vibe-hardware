@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.kicad_prl
+*.lck
+*-backups/
+.venv/
+report/
+comparison/
+change/
+Sample/
+Example/
+first/
+second/
+work/

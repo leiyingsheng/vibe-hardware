@@ -1,0 +1,31 @@
+version: 1
+project: divider
+requirements: []
+pcb:
+  nets:
+  - /IN
+  - /SENSE
+  - /RETURN
+schematic:
+  sheets:
+    divider.kicad_sch:
+      input:
+      - J1.1
+      - R1.1
+      sense:
+      - R1.2
+      - J3.1
+      - R2.1
+      return:
+      - R2.2
+      - J2.1
+apart: []
+observed:
+  source: KiCad
+  layers:
+  - F.Cu
+  - B.Cu
+  pages:
+  - divider.kicad_sch
+  footprints: 5
+  rules_mm: {}

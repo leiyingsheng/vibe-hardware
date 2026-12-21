@@ -1,0 +1,15 @@
+version: 1
+project: blank
+requirements: []
+pcb: {}
+schematic: {}
+apart: []
+observed:
+  source: KiCad
+  layers:
+  - F.Cu
+  - B.Cu
+  pages:
+  - blank.kicad_sch
+  footprints: 0
+  rules_mm: {}
